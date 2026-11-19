@@ -109,7 +109,7 @@ local RESOURCE_AMOUNT = {
 
 ## Behavior Notes
 
-- **Toggle state is tracked by the script.** The toggles for fog of war, UI visibility and instant build assume they start in the game's normal state (map hidden, UI visible, instant build off). If you change those settings through the console, the next keypress may appear to do nothing; press it again to resynchronize.
+- **Toggle state is tracked by the script.** The toggles for fog of war, UI visibility and instant build assume they start in the game's normal state (map hidden, UI visible, instant build off). If you change those settings through the console, the next keypress may appear to do nothing, press it again to resynchronize.
 - **UI mode hides the cursor.** `F8` hides the taskbar, mouse cursor, selection indicators and on-screen messages. Press `F8` again to restore everything.
 - **Simulation speed keys are presets.** They set a fixed rate and do not cycle.
 
