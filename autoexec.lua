@@ -57,7 +57,7 @@ function toggle_fow()
     if fow_mode then
         FOW_RevealAll()
     else
-        FOW_Reset()
+        FOW_UnRevealAll()
     end
 end
 
@@ -78,11 +78,6 @@ function toggle_ui_visibility()
 end
 
 function toggle_instant_build()
-    if instant_build == false then
-        sd_instant_build = 1
-        instant_build = true
-    else
-        sd_instant_build = 0
-        instant_build = false
-    end
+    instant_build = not instant_build
+    sd_instant_build = instant_build and 1 or 0
 end
