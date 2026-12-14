@@ -2,7 +2,7 @@
 
 # Dawn of War – Gameplay Utility Script
 
-**One-key cheats and quality-of-life tools for *Warhammer 40,000: Dawn of War – Definitive Edition***
+**One-key gameplay tools and quality-of-life utilities for *Warhammer 40,000: Dawn of War – Definitive Edition***
 
 ![Game](https://img.shields.io/badge/Game-Dawn_of_War_Definitive_Edition-8B0000)
 ![Language](https://img.shields.io/badge/Language-Lua-2C2D72?logo=lua&logoColor=white)
@@ -53,11 +53,13 @@ A lightweight, single-file Lua script that binds useful gameplay utilities to th
 ## Installation
 
 1. Clone or download this repository.
-2. Copy the `.lua` script into the game's installation folder, usually:
+2. Copy `autoexec.lua` into the game's installation folder, usually:
 
    ```text
    Steam\steamapps\common\Dawn of War - Definitive Edition
    ```
+
+   If you already have an `autoexec.lua` there, back it up or merge the two files first, because copying will replace it.
 
 3. Launch the game. The script loads automatically.
 4. Use the hotkeys above in-game.
@@ -66,12 +68,12 @@ A lightweight, single-file Lua script that binds useful gameplay utilities to th
 
 Pressing `F2` detects your race and sets each of its resources to the amount below.
 
-| Race              | Resources                 | Amount per resource                                 |
-| ----------------- | ------------------------- | --------------------------------------------------- |
-| Necrons           | Power                     | 100,000                                             |
-| Dark Eldar        | Requisition, Power, Souls | 100,000 / 100,000 / 10,000                          |
-| Sisters of Battle | Requisition, Power, Faith | 100,000 / 100,000 / 10,000                          |
-| All other races   | Requisition, Power        | 100,000 each                                        |
+| Race              | Resources                 | Amount per resource        |
+| ----------------- | ------------------------- | -------------------------- |
+| Necrons           | Power                     | 100,000                    |
+| Dark Eldar        | Requisition, Power, Souls | 100,000 / 100,000 / 10,000 |
+| Sisters of Battle | Requisition, Power, Faith | 100,000 / 100,000 / 10,000 |
+| All other races   | Requisition, Power        | 100,000 each               |
 
 > [!NOTE]
 > `F2` **sets** each resource to the configured value, it does not add to what you already have. Pressing it repeatedly simply refills you to the same amount.
@@ -80,10 +82,10 @@ Pressing `F2` detects your race and sets each of its resources to the amount bel
 
 Resource behavior is controlled by two tables at the top of the script.
 
-| Table             | Purpose                                                              |
-| ----------------- | -------------------------------------------------------------------- |
+| Table             | Purpose                                                               |
+| ----------------- | --------------------------------------------------------------------- |
 | `RESOURCES`       | Which resources each race receives, keyed by the race's internal name |
-| `RESOURCE_AMOUNT` | How much of each resource is granted                                 |
+| `RESOURCE_AMOUNT` | How much of each resource is granted                                  |
 
 ```lua
 local RESOURCES = {
