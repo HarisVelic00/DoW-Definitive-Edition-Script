@@ -116,4 +116,4 @@ local RESOURCE_AMOUNT = {
 ## Compatibility
 
 - **Game:** Warhammer 40,000: Dawn of War – Definitive Edition
-- **Intended use:** single-player and skirmish against AI. Changing resources, speed or build rules locally is likely to cause desyncs in multiplayer and may count as cheating there, so don't use it in online matches.
+- **Intended use:** single-player and skirmish against AI. Changing resources, speed or build rules locally is likely to cause desyncs or other issues in multiplayer, so don't use it in online matches.
