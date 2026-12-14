@@ -19,6 +19,7 @@ A lightweight, single-file Lua script that binds useful gameplay utilities to th
 - [Features](#features)
 - [Hotkeys](#hotkeys)
 - [Installation](#installation)
+- [Enable developer mode](#enable-developer-mode)
 - [Resource System](#resource-system)
 - [Configuration](#configuration)
 - [Behavior Notes](#behavior-notes)
@@ -63,6 +64,16 @@ A lightweight, single-file Lua script that binds useful gameplay utilities to th
 
 3. Launch the game. The script loads automatically.
 4. Use the hotkeys above in-game.
+
+## Enable developer mode
+
+The script only works with the game's developer mode on:
+
+1. Add the `-dev` launch option. In Steam, right-click the game, then go to **Properties > General > Launch Options** and enter `-dev`. Alternatively, enable `-dev` in Mod Manager.
+2. Launch the game.
+3. In a skirmish, tick **Enable Cheats** in the game options before you start the match.
+
+Without developer mode and cheats enabled, the game ignores the commands and the hotkeys do nothing.
 
 ## Resource System
 
