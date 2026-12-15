@@ -1,8 +1,8 @@
 <div align="center">
 
-# Dawn of War – Gameplay Utility Script
+# Dawn of War - Gameplay Utility Script
 
-**One-key gameplay tools and quality-of-life utilities for *Warhammer 40,000: Dawn of War – Definitive Edition***
+**One-key gameplay tools and quality-of-life utilities for *Warhammer 40,000: Dawn of War - Definitive Edition***
 
 ![Game](https://img.shields.io/badge/Game-Dawn_of_War_Definitive_Edition-8B0000)
 ![Language](https://img.shields.io/badge/Language-Lua-2C2D72?logo=lua&logoColor=white)
